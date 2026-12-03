@@ -313,14 +313,8 @@ export function Plans() {
             </ul>
           </div>
           <div className="plan-card plan-premium rounded-3xl p-7 sm:p-8">
-            <div className="flex items-baseline justify-between gap-4">
-              <h3 className="font-headline font-bold text-white text-2xl">Premium</h3>
-              <p className="font-headline text-white">
-                <span className="text-3xl font-bold">$4.99</span>{" "}
-                <span className="text-white/60 text-sm">USD al mes</span>
-              </p>
-            </div>
-            <p className="mt-1 text-white/55">Cancela cuando quieras</p>
+            <h3 className="font-headline font-bold text-white text-2xl">Premium</h3>
+            <p className="mt-1 text-white/55">Mensual, cancela cuando quieras</p>
             <ul className="mt-7 grid gap-3.5">
               {PREMIUM.map((t) => (
                 <li key={t} className="flex items-start gap-3 text-white">
@@ -334,7 +328,7 @@ export function Plans() {
           </div>
         </div>
         <p className="mt-6 text-center text-sm text-white/45">
-          Premium llega muy pronto dentro de la app. Los beneficios pueden cambiar; consulta los{" "}
+          Premium llega muy pronto dentro de la app, con el precio de tu país. Los beneficios pueden cambiar; consulta los{" "}
           <a href="/terms" className="underline hover:text-white">
             términos
           </a>
