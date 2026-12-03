@@ -9,7 +9,7 @@ export function Privacy() {
   return (
     <LegalLayout
       title={lang === "es" ? "Política de Privacidad" : "Privacy Policy"}
-      lastUpdated={lang === "es" ? "20 de julio de 2026" : "July 20, 2026"}
+      lastUpdated={lang === "es" ? "3 de diciembre de 2026" : "December 3, 2026"}
     >
       <LangSwitch lang={lang} onChange={setLang} />
       {lang === "es" ? <PrivacyES /> : <PrivacyEN />}
@@ -62,7 +62,7 @@ function PrivacyES() {
       <H3>Datos de uso de la app</H3>
       <ul className="list-disc pl-5 space-y-1.5">
         <li>Rutinas de ejercicio, sets, repeticiones, peso, RPE</li>
-        <li>Comidas registradas, macros, calorías, fotos de comidas y etiquetas (procesadas localmente y/o por nuestro proveedor de IA)</li>
+        <li>Comidas registradas, macros, calorías, fotos de comidas y etiquetas (procesadas en tu dispositivo y, solo si lo aceptas, por un proveedor externo de IA; ver sección 4)</li>
         <li>Sesiones de meditación completadas y reflexiones escritas</li>
         <li>Misiones diarias, rachas, progreso</li>
         <li>Configuración personalizada y preferencias</li>
@@ -115,6 +115,7 @@ function PrivacyES() {
         <li><strong className="text-slate-300">Google Sign-In:</strong> autenticación opcional</li>
         <li><strong className="text-slate-300">Sign in with Apple:</strong> autenticación opcional</li>
         <li><strong className="text-slate-300">ML Kit (Google):</strong> reconocimiento de texto en fotos (procesamiento local en tu dispositivo)</li>
+        <li><strong className="text-slate-300">Proveedor externo de inteligencia artificial:</strong> analiza la foto o la descripción (escrita o dictada) de una comida, o la foto de una etiqueta nutricional, para estimar calorías y macros. Solo se usa si aceptas el aviso «Analizar con IA» en la app. Recibe únicamente el contenido de la comida, no tu nombre ni tu correo. Puedes quitar el permiso cuando quieras en Ajustes → Análisis de comidas con IA; sin él, nada se envía a este proveedor.</li>
       </ul>
 
       <H2>5. Datos de salud (Apple Salud / Health Connect)</H2>
@@ -213,7 +214,7 @@ function PrivacyEN() {
       <H3>App usage data</H3>
       <ul className="list-disc pl-5 space-y-1.5">
         <li>Workout routines, sets, reps, weight, RPE</li>
-        <li>Logged meals, macros, calories, food and label photos (processed locally and/or by our AI provider)</li>
+        <li>Logged meals, macros, calories, food and label photos (processed on your device and, only if you agree, by an external AI provider; see section 4)</li>
         <li>Completed meditation sessions and written reflections</li>
         <li>Daily missions, streaks, progress</li>
         <li>Custom settings and preferences</li>
@@ -266,6 +267,7 @@ function PrivacyEN() {
         <li><strong className="text-slate-300">Google Sign-In:</strong> optional authentication</li>
         <li><strong className="text-slate-300">Sign in with Apple:</strong> optional authentication</li>
         <li><strong className="text-slate-300">ML Kit (Google):</strong> text recognition on photos (processed locally on your device)</li>
+        <li><strong className="text-slate-300">External artificial intelligence provider:</strong> analyzes the photo or the description (typed or dictated) of a meal, or the photo of a nutrition label, to estimate calories and macros. It is used only if you accept the "Analyze with AI" notice in the app. It receives only the meal content, not your name or email. You can withdraw this permission anytime in Settings → Meal analysis with AI; without it, nothing is sent to this provider.</li>
       </ul>
 
       <H2>5. Health data (Apple Health / Health Connect)</H2>
