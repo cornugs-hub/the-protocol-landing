@@ -1,11 +1,9 @@
-import { useState } from "react"
 import { Link } from "react-router-dom"
 import { LegalLayout } from "./LegalLayout"
-
-type Lang = "es" | "en"
+import { setLang, useLang, type Lang } from "../lib/lang"
 
 export function Terms() {
-  const [lang, setLang] = useState<Lang>("es")
+  const lang = useLang()
   return (
     <LegalLayout
       title={lang === "es" ? "Términos de Servicio" : "Terms of Service"}

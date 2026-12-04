@@ -1,10 +1,8 @@
-import { useState } from "react"
 import { LegalLayout } from "./LegalLayout"
-
-type Lang = "es" | "en"
+import { setLang, useLang, type Lang } from "../lib/lang"
 
 export function AccountDeletion() {
-  const [lang, setLang] = useState<Lang>("es")
+  const lang = useLang()
 
   return (
     <LegalLayout

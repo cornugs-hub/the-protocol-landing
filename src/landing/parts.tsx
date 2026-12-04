@@ -1,10 +1,11 @@
 import type { ReactNode } from "react"
 import { AppleLogo, PlayLogo } from "./icons"
+import { useLang } from "../lib/lang"
 
 export const PLAY_STORE_URL =
   "https://play.google.com/store/apps/details?id=com.cornugs.theprotocolapp"
 export const APP_STORE_URL =
-  "https://apps.apple.com/mx/app/the-protocol/id6767892029"
+  "https://apps.apple.com/app/the-protocol/id6767892029"
 
 /** A real screenshot of the app in a phone frame. The images are the
  *  store captures (demo data, no real users), 600px WebP, ~40 KB each. */
@@ -51,10 +52,11 @@ export function Phone({
 
 /** The two store buttons, always together. */
 export function StoreButtons({ className = "" }: { className?: string }) {
+  const es = useLang() === "es"
   return (
     <div className={`flex flex-col min-[420px]:flex-row gap-3 ${className}`}>
-      <StoreButton href={APP_STORE_URL} small="Descárgala en" big="App Store" icon={<AppleLogo size={26} />} />
-      <StoreButton href={PLAY_STORE_URL} small="Disponible en" big="Google Play" icon={<PlayLogo size={24} />} />
+      <StoreButton href={APP_STORE_URL} small={es ? "Descárgala en" : "Download on the"} big="App Store" icon={<AppleLogo size={26} />} />
+      <StoreButton href={PLAY_STORE_URL} small={es ? "Disponible en" : "Get it on"} big="Google Play" icon={<PlayLogo size={24} />} />
     </div>
   )
 }
