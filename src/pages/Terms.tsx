@@ -99,8 +99,9 @@ function TermsES() {
       </p>
 
       <H2>6. Suscripciones premium</H2>
-      <p>Algunas funciones requieren una suscripción Premium. El precio depende de tu país y se muestra en la app y en la tienda, en tu moneda, antes de comprar. La suscripción se renueva automáticamente cada mes hasta que la canceles desde tu cuenta de Google Play o App Store; la cancelación aplica al final del periodo ya pagado.</p>
+      <p>Algunas funciones requieren una suscripción Premium. El precio depende de tu país y se muestra en la app y en la tienda, en tu moneda, antes de comprar. La suscripción se renueva automáticamente cada mes o cada año, según el plan que elijas, hasta que la canceles desde tu cuenta de Google Play o App Store; la cancelación aplica al final del periodo ya pagado. Si tu plan incluye una prueba gratis, no se cobra nada si cancelas antes de que termine; la prueba se ofrece una sola vez por cuenta de la tienda.</p>
       <p>Las funciones, límites y contenidos incluidos en Premium pueden cambiar con el tiempo: podemos agregar, modificar o retirar funciones para mejorar el servicio. Si cambiamos el precio, te avisaremos con anticipación por la app o la tienda, y el nuevo precio solo aplicará a partir de tu siguiente renovación, conforme a las reglas de Google Play y App Store. Si no estás de acuerdo, puedes cancelar antes de que se renueve.</p>
+<p>Las funciones de inteligencia artificial (fotos y descripciones de comidas) tienen límites de uso justo, que la app muestra como un máximo («hasta»). Podemos ajustarlos para mantener el servicio. Si los reducimos, te avisaremos con anticipación en la app, y quien ya pagó su periodo conserva los límites anteriores hasta su siguiente renovación.</p>
       <p>Los reembolsos se gestionan según las políticas de la tienda donde compraste.</p>
 
       <H2>7. Disponibilidad</H2>
@@ -202,8 +203,9 @@ function TermsEN() {
       </p>
 
       <H2>6. Premium subscriptions</H2>
-      <p>Some features require a Premium subscription. The price depends on your country and is shown in the app and in the store, in your currency, before purchase. It renews automatically every month until you cancel it from your Google Play or App Store account; cancellation takes effect at the end of the period already paid.</p>
+      <p>Some features require a Premium subscription. The price depends on your country and is shown in the app and in the store, in your currency, before purchase. It renews automatically every month or every year, depending on the plan you choose, until you cancel it from your Google Play or App Store account; cancellation takes effect at the end of the period already paid. If your plan includes a free trial, you are not charged if you cancel before it ends; the trial is offered once per store account.</p>
       <p>The features, limits and content included in Premium may change over time: we may add, modify or remove features to improve the service. If we change the price, we will notify you in advance through the app or the store, and the new price will only apply from your next renewal, in line with Google Play and App Store rules. If you do not agree, you can cancel before it renews.</p>
+<p>The artificial intelligence features (meal photos and descriptions) have fair-use limits, which the app shows as a maximum ("up to"). We may adjust them to keep the service running. If we lower them, we will notify you in advance in the app, and anyone who has already paid for their period keeps the previous limits until their next renewal.</p>
       <p>Refunds are handled under the policies of the store where you purchased.</p>
 
       <H2>7. Availability</H2>
